@@ -1,0 +1,62 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 40px;
+}
+
+.assignment-container {
+  background: #fff;
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  color: #333;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #0078d7;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 15px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #0078d7;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+td img {
+  width: 150px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: #0078d7;
+  text-align: right;
+}
+
+.desc strong {
+  color: #222;
+  font-size: 1.05em;
+}
